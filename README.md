@@ -8,7 +8,13 @@
 
 Choose **Casual**, **Armored** or **Armed & Armored** for each character. In D&D 5e, players can do this right from their character sheet without macros.
 
-[Русский](#ru) · [English](#en) · [Changelog](CHANGELOG.md) · [MIT](LICENSE)
+[Русский](#ru) · [English](#en) · [Releases](https://github.com/GuitarPyro/sa-token-looks/releases) · [Changelog](CHANGELOG.md) · [MIT](LICENSE)
+
+**Установка в Foundry · Foundry Manifest URL**
+
+```text
+https://github.com/GuitarPyro/sa-token-looks/releases/latest/download/module.json
+```
 
 <details>
 <summary><strong>Русский · Как работают «Облики токенов»</strong></summary>
@@ -35,11 +41,13 @@ Choose **Casual**, **Armored** or **Armed & Armored** for each character. In D&D
 
 ### Установка и настройка
 
-1. Распакуйте `sa-token-looks.zip` в папку `Data/modules/sa-token-looks` в пользовательских данных Foundry. Если скачали исходники через **Code → Download ZIP**, переименуйте распакованную папку в `sa-token-looks` и поместите её в `Data/modules`. Проверьте путь `Data/modules/sa-token-looks/module.json`.
-2. Перезапустите Foundry, откройте мир и включите **Token Looks | Облики токенов** в управлении модулями. Другие модули для работы не нужны.
+1. В меню настройки Foundry откройте **Дополнительные модули → Установить модуль**. Вставьте ссылку на `module.json` из начала страницы в поле **Manifest URL** и нажмите **Установить**.
+2. Откройте мир и включите **Token Looks | Облики токенов** в управлении модулями. Другие модули для работы не нужны.
 3. Откройте панель с рубашкой. Нажмите **Настроить** рядом с героем или на шестерёнку, если уже выбирали картинки.
 4. Укажите файлы для трёх обликов. Для «Повседневного» модуль предложит текущее изображение. Для «В броне» и «В броне с оружием» выберите свои файлы.
 5. Отметьте **Менять облик вместе со всей группой**, если герой участвует в общей смене. Нажмите **Сохранить**, затем выберите облик в панели.
+
+**Установка вручную.** Скачайте [sa-token-looks.zip](https://github.com/GuitarPyro/sa-token-looks/releases/latest/download/sa-token-looks.zip), распакуйте в `Data/modules/sa-token-looks` и перезапустите Foundry. Файл `module.json` должен лежать прямо в этой папке.
 
 <img src="docs/screenshots/ru/editor.png" width="370" alt="Настройка трёх изображений, участия в группе и особенности для игрока">
 
@@ -96,11 +104,13 @@ Each character has their own artwork. If two looks share an image, the check mar
 
 ### Installation and setup
 
-1. Extract `sa-token-looks.zip` into `Data/modules/sa-token-looks` in your Foundry user data folder. If you used **Code → Download ZIP**, rename the extracted folder to `sa-token-looks` and place it in `Data/modules`. Check that the manifest is at `Data/modules/sa-token-looks/module.json`.
-2. Restart Foundry, open your world and enable **Token Looks | Облики токенов** under **Manage Modules**. No other modules are required.
+1. On the Foundry Setup screen, open **Add-on Modules → Install Module**. Paste the `module.json` link at the top of this page into **Manifest URL** and click **Install**.
+2. Open your world and enable **Token Looks | Облики токенов** under **Manage Modules**. No other modules are required.
 3. Open the shirt panel. Click **Configure** next to a character or use the gear icon to edit existing looks.
 4. Choose files for all three looks. **Casual** starts with the current token image. Choose your own files for **Armored** and **Armed & Armored**.
 5. Check **Include this character in party changes** if you want the character to follow party commands. Click **Save**, then pick a look in the panel.
+
+**Manual installation.** Download [sa-token-looks.zip](https://github.com/GuitarPyro/sa-token-looks/releases/latest/download/sa-token-looks.zip), extract it into `Data/modules/sa-token-looks` and restart Foundry. Make sure `module.json` is directly inside that folder.
 
 <img src="docs/screenshots/en/editor.png" width="370" alt="Three image fields, party membership and the player feature setting">
 
