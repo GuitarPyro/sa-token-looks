@@ -1,0 +1,39 @@
+{
+  "id": "sa-token-looks",
+  "title": "Token Looks | Облики токенов",
+  "description": "Switch between three looks for selected tokens or the whole party. D&D 5e players can choose from their character sheets. Три облика для выделенных токенов или всей группы. В D&D 5e игроки могут выбрать облик с листа героя.",
+  "version": "1.3.0",
+  "url": "https://github.com/GuitarPyro/sa-token-looks",
+  "readme": "https://github.com/GuitarPyro/sa-token-looks#readme",
+  "license": "https://github.com/GuitarPyro/sa-token-looks/blob/main/LICENSE",
+  "bugs": "https://github.com/GuitarPyro/sa-token-looks/issues",
+  "changelog": "https://github.com/GuitarPyro/sa-token-looks/blob/main/CHANGELOG.md",
+  "authors": [
+    {
+      "name": "GuitarPyro",
+      "url": "https://github.com/GuitarPyro"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.351"
+  },
+  "esmodules": [
+    "main.mjs"
+  ],
+  "styles": [
+    "looks.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "ru",
+      "name": "Русский",
+      "path": "lang/ru.json"
+    }
+  ]
+}
